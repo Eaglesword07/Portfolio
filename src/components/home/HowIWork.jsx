@@ -21,7 +21,7 @@ export default function HowIWork() {
             </p>
             <div>
               <h3 className="text-[28px]">{title}</h3>
-              <p className="mt-2.5 max-w-110 leading-relaxed">{text}</p>
+              <p className="mt-2.5 max-w-240 leading-relaxed">{text}</p>
             </div>
           </div>
         ))}

@@ -23,9 +23,13 @@ export default function AboutTeaser() {
 
       <div className="reveal flex flex-col gap-5">
         <Eyebrow>About me</Eyebrow>
-        <h2 className="text-[34px]">[A short headline about my approach.]</h2>
+        <h2 className="text-[34px]">Software, systems and robots, all designed to work together.</h2>
         <p className="text-base leading-relaxed">
-          [Two or three sentences about my background and how I work.]
+          I'm a software engineer with experience across web development, systems analysis and robotics, 
+          completed my master's degree researching autonomous navigation for crop-field robots. 
+          I've worked on AI chatbots, backend services and real-time graphics in C++, 
+          and I enjoy problems where software meets the real world. 
+          I approach each project by analysing the system first and building it in small, reviewable steps.
         </p>
 
         <div className="my-2 flex gap-10">

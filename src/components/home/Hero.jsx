@@ -51,7 +51,7 @@ export default function Hero() {
 
         <div className="absolute bottom-12 -left-3 rounded-2xl bg-ink px-5.5 py-4 text-paper motion-safe:animate-float md:-left-7">
           <p className="text-[28px] font-semibold leading-none">[20]+</p>
-          <p className="mt-1 text-xs">Projects completed</p>
+          <p className="mt-1 text-xs">Milestones achieved</p>
         </div>
         <div className="absolute -right-2 top-12 rounded-2xl bg-accent px-5.5 py-4 motion-safe:animate-float [animation-direction:reverse] [animation-duration:6s]">
           <p className="text-[28px] font-semibold leading-none">[3+] yrs</p>
