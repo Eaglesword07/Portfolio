@@ -31,7 +31,9 @@ export default function AboutHero() {
         </div>
         <div className="flex flex-col items-start gap-5">
           <p className="text-[17px]">
-            [Two or three sentences: my role, years of experience and what I focus on.]
+            I'm a software engineer with a background in systems analysis, currently working as a backend and lead developer. 
+            I've been building for the web since 2019, with the last couple of years in professional team settings. 
+            My focus is on well-structured, maintainable software and clear communication with the people I build it for.
           </p>
           <Button to="/contact" variant="accent">Say hello</Button>
         </div>
