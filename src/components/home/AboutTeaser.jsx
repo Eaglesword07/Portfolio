@@ -3,9 +3,9 @@ import Eyebrow from "../ui/Eyebrow";
 import Parallax from "../ui/Parallax";
 
 const stats = [
-  { value: "[00]+", label: "Projects" },
-  { value: "[00]+", label: "Clients" },
-  { value: "[00]%", label: "Retention" },
+  { value: "[20]+", label: "Projects" },
+  { value: "[10]+", label: "Clients" },
+  { value: "[95]%", label: "Retention" },
 ];
 
 export default function AboutTeaser() {

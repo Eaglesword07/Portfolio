@@ -1,6 +1,5 @@
 import Button from "../ui/Button";
 
-// Replace these with real images later (see the note below the code)
 const slides = [
   { src: "/images/hero/slide-1.webp", alt: "Portrait of Douglas Adekanye in a hood" },
   { src: "/images/hero/slide-2.webp", alt: "Pen-sketch portrait of Douglas Adekanye" },
@@ -51,11 +50,11 @@ export default function Hero() {
         </div>
 
         <div className="absolute bottom-12 -left-3 rounded-2xl bg-ink px-5.5 py-4 text-paper motion-safe:animate-float md:-left-7">
-          <p className="text-[28px] font-semibold leading-none">[00]+</p>
+          <p className="text-[28px] font-semibold leading-none">[20]+</p>
           <p className="mt-1 text-xs">Projects completed</p>
         </div>
         <div className="absolute -right-2 top-12 rounded-2xl bg-accent px-5.5 py-4 motion-safe:animate-float [animation-direction:reverse] [animation-duration:6s]">
-          <p className="text-[28px] font-semibold leading-none">[2+] yrs</p>
+          <p className="text-[28px] font-semibold leading-none">[3+] yrs</p>
           <p className="mt-1 text-xs">Experience</p>
         </div>
       </div>
