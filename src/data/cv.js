@@ -27,13 +27,41 @@ export const experience = [
 ];
 
 export const education = [
-  { period: "[Start] – [End]", title: "[Degree], [Institution]", text: "[Focus, thesis or honours.]" },
-  { period: "[Year]", title: "[Certification], [Issuer]" },
+  {
+    period: "2026",
+    title: "MSc Advanced Computer Science, University of Hull",
+    text: "Modules in autonomous robots, C++ programming and design, and real-time graphics. "+
+    "My dissertation designs an autonomous navigation system for an insect pest detection robot in open crop fields.",
+  },
+  {
+    period: "2023 – 2025",
+    title: "MSc System Analysis, Ternopil National Technical University",
+    text: "Focused on software and application development and analysis. "+
+    "My thesis was an information system for working effectively with personnel.",
+  },
+  {
+    period: "2019 – 2023",
+    title: "BSc Computer Science, Ternopil National Technical University",
+    text: "Computer and information systems and software engineering. "+
+    "My thesis was a research on the technologies to improve access and quality of video content.",
+  },
 ];
 
 export const whyMe = [
-  { title: "[Strength one]", text: "[One line of evidence or example.]" },
-  { title: "[Strength two]", text: "[One line of evidence or example.]" },
-  { title: "[Strength three]", text: "[One line of evidence or example.]" },
-  { title: "[Strength four]", text: "[One line of evidence or example.]" },
+  {
+    title: "I can lead and still write code",
+    text: "At IBM I led a team of 4 developers and AI engineers, and at Cadware I lead development while building the backend myself.",
+  },
+  {
+    title: "I understand the system, not just the code",
+    text: "My systems analysis background means I turn business needs into clear requirements, and I document the design with system maps and data flow diagrams.",
+  },
+  {
+    title: "I'm comfortable across the stack",
+    text: "I've moved from front-end freelance work to backend APIs, and I've integrated AI and ML models into a production chatbot.",
+  },
+  {
+    title: "I work well with a team",
+    text: "I run retrospectives and code reviews, use Agile and Azure DevOps day to day, and work closely with front-end developers, stakeholders and product managers.",
+  },
 ];
