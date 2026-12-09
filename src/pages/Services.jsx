@@ -20,7 +20,10 @@ export default function Services() {
 
         <article className="reveal flex min-h-55 flex-col gap-4 rounded-3xl bg-ink p-8 text-paper">
           <h3 className="text-[22px]">Not sure what you need?</h3>
-          <p>[Short line inviting a free intro call.]</p>
+          <p>Hiring, or have something to build? 
+            I'd welcome a conversation about your team, your role or your project.
+            And we can discuss how I can fit into achieving your goals.
+          </p>
           <Button to="/contact" variant="accent" className="self-start">
             Book a call
           </Button>
